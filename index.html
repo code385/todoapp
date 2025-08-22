@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App with Custom Alarm Sounds</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Todo.css" >
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tasks"></i> ToDo App</h1>
+            <p class="tagline">Organize your tasks with custom reminders</p>
+        </header>
+        
+        <div class="input-section">
+            <input type="text" placeholder="Enter your task..." id="taskInput">
+            <div class="time-input-container">
+                <i class="fas fa-clock"></i>
+                <input type="time" id="reminderTime">
+            </div>
+            
+            <div class="sound-select-container">
+                <label for="alarmSound"><i class="fas fa-music"></i> Alarm Sound:</label>
+                <select id="alarmSound">
+                    <option value="digital">Digital Beep</option>
+                    <option value="bell">Classic Bell</option>
+                    <option value="chime">Wind Chime</option>
+                    <option value="notification">Notification</option>
+                    <option value="alarm">Traditional Alarm</option>
+                </select>
+                <button class="test-sound-btn" id="testSoundBtn"><i class="fas fa-volume-up"></i> Test</button>
+            </div>
+            
+            <button id="addBtn"><i class="fas fa-plus"></i> Add Task</button>
+        </div>
+        
+        <ul id="taskList"></ul>
+        
+        <div class="task-count" id="taskCounter">0 tasks remaining</div>
+        
+        <div class="empty-state" id="emptyState">
+            <i class="fas fa-check-circle"></i>
+            <h3>No tasks yet</h3>
+            <p>Add a new task to get started</p>
+        </div>
+    </div>
+
+    <div class="notification" id="notification">
+        <i class="fas fa-bell"></i>
+        <span id="notificationText"></span>
+    </div>
+
+    <script src="Todo.js"></script>
+</body>
+</html>
